@@ -1,0 +1,182 @@
+{
+  "source": "AY-REC-001",
+  "evidence": "Direct transcription of visible palette labels from cropped original-resolution recording frames; not pixel samples. Project-specific examples, not mandatory tokens.",
+  "palettes": [
+    {
+      "name": "Strawberry",
+      "timestamp_seconds": 404,
+      "swatches": [
+        {
+          "name": "Scarlet (Skin)",
+          "hex": "#CF0023"
+        },
+        {
+          "name": "Rose Pink (Flesh)",
+          "hex": "#FF93A4"
+        },
+        {
+          "name": "Floral White (Core)",
+          "hex": "#FFFAF0"
+        },
+        {
+          "name": "Green (Leaves)",
+          "hex": "#2D5A27"
+        }
+      ]
+    },
+    {
+      "name": "Grape",
+      "timestamp_seconds": 408,
+      "swatches": [
+        {
+          "name": "Deep Violet (Skin)",
+          "hex": "#44085C"
+        },
+        {
+          "name": "Orchid (Skin)",
+          "hex": "#8E34B3"
+        },
+        {
+          "name": "Lilac (Bloom)",
+          "hex": "#EFC9FF"
+        },
+        {
+          "name": "Magnolia (Flesh)",
+          "hex": "#F3EBFE"
+        }
+      ]
+    },
+    {
+      "name": "Lemon",
+      "timestamp_seconds": 411,
+      "swatches": [
+        {
+          "name": "Yellow (Peel)",
+          "hex": "#FED900"
+        },
+        {
+          "name": "Butter (Flesh)",
+          "hex": "#FCE7A7"
+        },
+        {
+          "name": "Olive (Leaves)",
+          "hex": "#33691E"
+        },
+        {
+          "name": "Chestnut (Pith)",
+          "hex": "#744D34"
+        }
+      ]
+    },
+    {
+      "name": "Passion fruit",
+      "timestamp_seconds": 414,
+      "swatches": [
+        {
+          "name": "Aubergine (Skin)",
+          "hex": "#4B1D6E"
+        },
+        {
+          "name": "Golden Yellow (Pulp)",
+          "hex": "#F5D328"
+        },
+        {
+          "name": "Ecru (Rind)",
+          "hex": "#FBF5E0"
+        },
+        {
+          "name": "Umber (Seeds)",
+          "hex": "#2A1508"
+        }
+      ]
+    },
+    {
+      "name": "Peach",
+      "timestamp_seconds": 1024,
+      "swatches": [
+        {
+          "name": "Vermilion (Flesh)",
+          "hex": "#FF521C"
+        },
+        {
+          "name": "Peach (Skin)",
+          "hex": "#FFAB76"
+        },
+        {
+          "name": "Seashell (Interior)",
+          "hex": "#FFF4E2"
+        },
+        {
+          "name": "Cocoa (Pit)",
+          "hex": "#5D4037"
+        }
+      ]
+    },
+    {
+      "name": "Mango",
+      "timestamp_seconds": 1186,
+      "swatches": [
+        {
+          "name": "Gold (Flesh)",
+          "hex": "#FFB314"
+        },
+        {
+          "name": "Orange (Skin)",
+          "hex": "#DF6E23"
+        },
+        {
+          "name": "Vanilla (Interior)",
+          "hex": "#FFF3DC"
+        },
+        {
+          "name": "Espresso (Pit)",
+          "hex": "#3D1F0A"
+        }
+      ]
+    },
+    {
+      "name": "Kiwi",
+      "timestamp_seconds": 1192,
+      "swatches": [
+        {
+          "name": "Lime Green (Flesh)",
+          "hex": "#92C800"
+        },
+        {
+          "name": "Pistachio (Flesh)",
+          "hex": "#C4D783"
+        },
+        {
+          "name": "Champagne (Core)",
+          "hex": "#FDEECB"
+        },
+        {
+          "name": "Walnut (Seeds)",
+          "hex": "#7F5B41"
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "timestamp_seconds": 1195,
+      "swatches": [
+        {
+          "name": "Blue (Skin)",
+          "hex": "#10276B"
+        },
+        {
+          "name": "Cornflower (Skin)",
+          "hex": "#588DD2"
+        },
+        {
+          "name": "Periwinkle (Bloom)",
+          "hex": "#C0CFFF"
+        },
+        {
+          "name": "Pearl (Flesh)",
+          "hex": "#F4F1EE"
+        }
+      ]
+    }
+  ]
+}
