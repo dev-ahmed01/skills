@@ -1,0 +1,18 @@
+# Private research media and outputs
+/recording-work/
+/ayzz-recording-parts/
+/private/
+/local-evidence/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.vtt
+.env
+.env.*
+__pycache__/
+*.pyc

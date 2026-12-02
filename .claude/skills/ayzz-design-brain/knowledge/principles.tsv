@@ -1,0 +1,92 @@
+id	category	evidence_kind	rule	source_ids
+AY-001	direction	creator_description	Use client goals, audience and brand concept to determine the visual direction before opening the design tool.	YT-009
+AY-002	workflow	creator_description	Make visual choices intentionally rather than allowing a generic AI prompt or template to determine the identity.	YT-001,YT-002
+AY-003	workflow	creator_description	Use a prepared Figma design as an input to AI implementation, with Figma MCP where available.	YT-001,YT-002
+AY-004	motion	creator_description	Show movement in the design phase to communicate the intended experience to clients and developers.	YT-004,YT-009
+AY-005	motion	creator_description	Describe each animation in a detailed prompt or provide an authored motion reference alongside a concise instruction.	YT-001,YT-002
+AY-006	workflow	creator_description	Inspect the first build and refine individual sections; use motion references to clarify missed interactions.	YT-001,YT-002
+AY-007	responsive	creator_description	The published Figma-to-code workflow includes a mobile adaptation stage before deployment.	YT-001
+AY-008	research	mirrored_caption	Treat high-quality references as a meaningful input to web and interface design.	IG-001
+AY-009	motion	mirrored_caption	The creator presents Figma Smart Animate with custom curves; exact values and use cases are not established by the caption.	IG-002
+AY-010	direction	creator_post_transcript	Establish business purpose and desired user action before arranging the site.	LI-007
+AY-011	architecture	creator_post_transcript	Set page scope and homepage priorities during planning.	LI-007
+AY-012	research	creator_post_transcript	Investigate competitors during discovery and use AI as a research aid.	LI-007
+AY-013	direction	creator_post_transcript	Prepare brand and visual resources before the design phase.	LI-007
+AY-014	motion	creator_post_transcript	Decide whether depth and movement contribute to the brand; avoid unnecessary 3D.	LI-007
+AY-015	workflow	creator_post_transcript	Select a development platform for the project rather than its prestige.	LI-007
+AY-016	workflow	creator_post_transcript	The agency combines platform layout capabilities with specialised motion tools where needed.	LI-007
+AY-017	motion	creator_post_transcript	Layered flat media and motion can substitute for some apparent 3D effects.	LI-007
+AY-018	conversion	creator_post_transcript	Express the value proposition clearly for the intended audience.	LI-008
+AY-019	conversion	creator_post_transcript	Use a concrete action rather than a vague link label.	LI-008
+AY-020	conversion	creator_post_transcript	Make the main action stand out and give the alternative less visual emphasis.	LI-008
+AY-021	visual	creator_post_transcript	Show the product or the service outcome instead of unrelated decorative imagery.	LI-008
+AY-022	conversion	creator_post_transcript	Put relevant credibility signals near the first decision point.	LI-008
+AY-023	content	creator_post_transcript	Avoid vague, complicated or jargon-heavy marketing language.	LI-008
+AY-024	architecture	creator_post_transcript	The creator recommends progressing from introduction and problem to solution, reassurance and action.	LI-009
+AY-025	conversion	creator_post_transcript	Present what the buyer receives, not only a description of the business.	LI-009
+AY-026	conversion	creator_post_transcript	Reinforce credibility before the closing conversion opportunity.	LI-009
+AY-027	conversion	creator_post_transcript	Offer a secondary lead-capture route for visitors not ready to convert.	LI-009
+AY-028	architecture	creator_post_transcript	Adjust section count to the complexity of the offer.	LI-009
+AY-029	workflow	creator_post_transcript	Choose research activities according to project resources while maintaining core UX quality.	LI-010
+AY-030	visual	creator_post_transcript	Clear messaging, actions, hierarchy and clean composition remain important on constrained projects.	LI-010
+AY-031	research	creator_post_transcript	Study layout structure and layers alongside animated references.	LI-001
+AY-032	motion	creator_post_transcript	Treat animations as transitions between defined visual states.	LI-001
+AY-033	motion	creator_post_transcript	Study entry order, delays, timing and easing in motion examples.	LI-001
+AY-034	learning	creator_post_transcript	Practice motion and layout rather than only consuming tutorials.	LI-001
+AY-035	motion	creator_post_transcript	Finish the intended composition before constructing its preceding animation states.	LI-002
+AY-036	motion	creator_post_transcript	Use successive frame states to choreograph movement and changes in scale and color.	LI-002
+AY-037	tools	creator_post_transcript	Preview and adjust reusable motion components in design tooling.	LI-003
+AY-038	components	creator_post_transcript	Use distinct expanded and collapsed category states, coordinated with category selection.	LI-004
+AY-039	components	creator_post_transcript	Coordinate the displayed category number and media with active category changes.	LI-004
+AY-040	visual	creator_post_transcript	A demonstrated illustrated interface uses layered imagery, text and controls.	LI-005
+AY-041	design-system	creator_post_transcript	Keep colour, type, spacing, grid and effects consistent through a shared system.	LI-006
+AY-042	design-system	creator_post_transcript	Configure a reusable component base for the project rather than rebuilding every piece.	LI-006
+AY-043	visual	creator_post_transcript	The tutorial combines a directional translucent fill, graduated outline and background blur.	LI-011
+AY-044	workflow	creator_post_transcript	The agency sometimes uses dedicated motion tooling when Figma is insufficient.	LI-012
+AY-045	workflow	creator_post_transcript	Recorded walkthroughs support client feedback and design explanations.	LI-012
+AY-046	workflow	creator_post_transcript	Centralise timelines, operating procedures and client workflow information.	LI-012
+AY-047	colour	creator_description	Choose colours with the intended audience and emotional direction in mind.	YT-011
+AY-048	colour	creator_description	Distinguish primary, secondary and neutral colours.	YT-011
+AY-049	colour	creator_description	Use the 60:30:10 colour distribution heuristic to balance a composition.	YT-011
+AY-050	layout	creator_caption	Organise content using a twelve-column or equivalent responsive grid.	LI-013
+AY-051	layout	creator_caption	Give content sufficient separation and internal breathing room.	LI-013
+AY-052	typography	creator_caption	Keep the number of typefaces to two or three at most in typical clean layouts.	LI-013
+AY-053	colour	creator_caption	Limit palette variety to clear primary, secondary and accent roles.	LI-013
+AY-054	layout	creator_caption	Use size, weight and placement to establish reading order.	LI-013
+AY-055	layout	creator_caption	Use flexible grids, scalable imagery and suitable breakpoints.	LI-013
+AY-056	typography	creator_caption	Select fonts that work across required scales and suit client contexts, rather than chasing trends.	LI-014,YT-015
+AY-057	motion	creator_caption	Treat easing as essential to the quality of an animation.	LI-016
+AY-058	layout	creator_caption	Treat the footer as part of the designed experience, not leftover space.	LI-017
+AY-059	motion	creator_caption	Prefer movement that reinforces the content rather than decorative spectacle.	LI-018
+AY-060	ux	creator_caption	Organise user flows and page structure before detailed visual work.	LI-019
+AY-061	ux	creator_caption	Validate usability with real users and refine based on feedback.	LI-019
+AY-062	workflow	creator_caption	Provide developers with a comprehensive design package.	LI-019
+AY-063	ux	creator_caption	Visual appeal does not compensate for confusing navigation or abandoned tasks.	LI-020
+AY-064	ux	case_study_inference	Address the learner and mentor problems together when designing two-sided features.	WEB-005
+AY-065	workflow	case_study_inference	In the Thought Cloud project, research sketches substituted for formal wireframes under constraints.	WEB-005
+AY-066	ux	case_study_inference	Treat insufficient colour contrast as a usability issue, not just an aesthetic one.	WEB-006
+AY-067	ux	case_study_inference	Identify and streamline confusing or lengthy checkout tasks.	WEB-006
+AY-068	ux	case_study_inference	Use outcome metrics and usability feedback to evaluate a redesign.	WEB-006
+AY-069	ux	case_study_inference	Integrate related capabilities when switching between tools is a real user problem.	WEB-007
+AY-070	ux	case_study_inference	Obtain feedback from potential users even when formal research is unavailable.	WEB-007
+AY-071	ux	case_study_inference	Identify organisational outcomes and user needs independently.	WEB-008
+AY-072	ux	case_study_inference	Use contextual inquiry to understand existing behaviour and friction.	WEB-008
+AY-073	ux	case_study_inference	Use research findings to define problems and map journeys.	WEB-008
+AY-074	ux	creator_caption	Reduce unnecessary simultaneous choices to make decisions easier.	LI-025
+AY-075	ux	creator_caption	Target size and distance affect ease of interaction.	LI-025
+AY-076	layout	creator_caption	Spatial closeness communicates relationships.	LI-025
+AY-077	ux	creator_caption	Leverage patterns users already know rather than reinventing routine interactions.	LI-025
+AY-078	workflow	published_transcript	Offer different visual directions before committing to one concept.	LI-026
+AY-079	workflow	published_transcript	Use generated structure as a starting point, then apply real brand colours, type and component styling.	LI-026
+AY-080	conversion	creator_caption	Pricing tier presentation and hierarchy should help users compare and select an appropriate offer.	LI-027
+AY-081	motion	creator_caption	Consider how moving elements relate spatially, not just isolated easing or duration.	LI-028,LI-029
+AY-082	direction	creator_caption	Do not depend on a single repetitive algorithmic inspiration feed.	LI-030
+AY-083	workflow	creator_description	Use a recorded interactive prototype to communicate the intended experience.	YT-007
+AY-084	typography	secondary_index	Use a systematic type hierarchy instead of choosing font sizes ad hoc.	WEB-012
+AY-085	motion	secondary_summary	For complex hover motion, supply both designed states to avoid guessed geometry.	WEB-011
+AY-086	motion	secondary_summary	Avoid excessive empty scroll distance between a motion sequence and the following content.	WEB-011
+AY-087	motion	secondary_summary	Animate the intended subelement rather than inadvertently transforming the whole component.	WEB-011
+AY-088	motion	secondary_summary	A demonstration uses staggered text reveal and depth cues through scale and layering.	WEB-011
+AY-089	direction	secondary_summary	When a generated visual effect misses the intended appearance, provide a designed reference.	WEB-011
+AY-090	agency	published_transcript	A portfolio helps persuade prospective clients; it does not replace a client acquisition process.	LI-032
+AY-091	agency	published_transcript	Consistent organic publishing can help create opportunities beyond a static portfolio.	LI-032
