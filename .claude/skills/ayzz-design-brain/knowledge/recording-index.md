@@ -1,10 +1,12 @@
 # Recording-derived implementation index
-AY-REC-001 — preliminary text and visual research, 2026-12-02. This index supplements the existing 91 source-linked principles. T IDs are readable text or visible documented practice; V IDs are visual inferences. Some entries corroborate existing principles; do not add all 36 to the baseline rule count. Use evidence notes for exact timestamps, context, limitations, and tests.
+AY-REC-001 — preliminary text and visual research, 2026-12-02. This index supplements the existing 91 source-linked principles. T IDs are readable text or visible documented practice; V IDs are visual inferences. Some entries corroborate existing principles; do not add all 46 to the baseline rule count. Use evidence notes for exact timestamps, context, limitations, and tests.
 
 Evidence files:
 - B1: recordings/AY-REC-001-batch-0001-0002.md
 - B2: recordings/AY-REC-001-batch-0003-0006.md
 - B3: recordings/AY-REC-001-batch-0007-0016.md
+- D1: recordings/AY-REC-001-dense-pass-01.md — palettes and closer visual review
+- D2: recordings/AY-REC-001-caption-pass-02.md — direct on-screen instruction review
 
 | ID | Category | Actionable adaptation | Evidence |
 |---|---|---|---|
@@ -45,6 +47,17 @@ Evidence files:
 | V-023 | Proof | Pair contextual case-study metrics with relevant work imagery. | B3 R030 |
 | V-024 | Brand | Carry a coherent metaphor through hero, process and footer, without blocking content. | B3 R030 |
 
+| T-013 | Hero audit | If a hero is visually cluttered, remove unnecessary elements and provide breathing room. | D2 H01 |
+| T-014 | Hero typography | For a hero that lacks impact, exaggerate display type, mask a photo into decorative lettering and bring the product forward when appropriate. | D2 H02 |
+| T-015 | Hero depth | When the composition appears flat, add a realistic cast shadow beneath the subject and position display text behind it. | D2 H03 |
+| T-016 | Hero composition | For an overly plain composition, introduce a purposeful gradient and let display type depart slightly from the grid. | D2 H04 |
+| T-017 | Hero identity | When a design lacks personality, consider custom display lettering and slight individual letter rotation. | D2 H05 |
+| T-018 | Art direction | Bold style: exaggerate scale and use strongly contrasting colors. | D2 S01 |
+| T-019 | Art direction | Minimal style: reduce decorative display text scale and increase breathing room between elements. | D2 S02 |
+| T-020 | Art direction | Brutalist style in the demonstrated example: monochrome image, one bold heading color and graphic shapes. | D2 S03 |
+| T-021 | Art direction | Cinematic style: darken the photograph and use one bright contrasting color for the remaining graphic elements. | D2 S04 |
+| T-022 | Art direction | Editorial style: pair a serif with a display typeface and layer the display composition behind the subject. | D2 S05 |
+
 ## Execution recipes (independent engineering adaptations)
 ### Property discovery hero — T-010–012, AY-018–023
 1. Specify offering, geography, differentiator and desired next action. For listings, use actual search as primary action when suitable; secondary may be browse or consult, not an equally prominent duplicate.
@@ -67,3 +80,9 @@ Evidence files:
 1. Capture audience, pain points, differentiation, desired emotional response, brand personality, admired references and why, voice, evidence.
 2. Build sitemap and low-fidelity sections before styling; ensure core action, trust, service content, price/terms where relevant, coverage and FAQs.
 3. Implement consistent brand tokens and responsive layouts, then test actual service task and publish only after review.
+
+### Five-fix diagnostic playbook — T-013–017
+Audit before choosing a treatment: clutter → remove and space; low impact → display scale and foreground/background layering; flatness → plausible shadow; plain composition → controlled accent gradient and deliberate grid exception; weak personality → expressive lettering. Preserve essential content, actual CTA functionality, text contrast, accessible reading order and responsive layout. Do not use all five treatments together by default. Compare before/after and explain the defect each change solves.
+
+### Five-style art-direction study — T-018–022
+Keep the same licensed subject and content goal across five original composition variants: bold, minimal, brutalist, cinematic, editorial. Define palette, image treatment, type role, scale, whitespace, crop and overlap for each. Apply styles to display/art direction, not body text or essential controls. Pick one based on audience and brand; preserve legibility. Use knowledge/palettes.json for the creator's eight labelled nature palettes (32 colors), as optional examples rather than universal tokens.

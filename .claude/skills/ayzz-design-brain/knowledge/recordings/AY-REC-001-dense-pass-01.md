@@ -1,5 +1,5 @@
 # AY-REC-001 — targeted dense pass: palette, composition and motion handoff
-Date: 2026-12-02. Reopened original recording clips 0003, 0004, 0005, 0009 and 0010. Inspected four 1-second contact sheets (240–251s, 400–411s, 412–423s, 424–435s, plus 436–443s and 492–503s: 68 sheet cells total), two cropped palette sheets (14 crops, some blank or repeated) and one full frame at 1195s. These are targeted inspections, not an exhaustive review of all 16 clips. Some samples overlap prior passes. Read only legible words, do not reconstruct missing captions.
+Date: 2026-12-02. Reopened original recording clips 0003, 0004, 0005, 0009 and 0010. Inspected six 1-second contact sheets (240–251s, 400–411s, 412–423s, 424–435s, plus 436–443s and 492–503s: 68 sheet cells total), two cropped palette sheets (14 crops, some blank or repeated) and one full frame at 1195s. These are targeted inspections, not an exhaustive review of all 16 clips. Some samples overlap prior passes. Read only legible words, do not reconstruct missing captions.
 
 ## D-001 — Color examples (T-002 corroborated)
 Eight palettes, 32 labelled hex values are now captured in ../palettes.json. Evidence at 404, 408, 411, 414, 1024, 1186, 1192, 1195s. Passion fruit and blueberry newly identified; mango now has readable values. The creator shows sample designs using strawberry red, grape violet, lemon yellow/green and peach warm hues at 405, 409, 412 and 418s. The examples transfer color relationships into designs, not literal fruit imagery requirements. Use the palette as inspiration; map roles based on brief and test actual contrast. Label hex values are transcribed as shown even when color appearance varies because of compression. No extra palette inferred.
@@ -20,3 +20,5 @@ These are five context-specific fixes, not a universal rule to enlarge every hea
 
 ## Remaining gaps
 The broader archive and recording are not fully understood yet. Rapid captions outside these targeted windows are unreviewed. Exact animation settings are not shown legibly here; the recording is edited so playback timing is not equivalent to implementation timing. Real-estate lesson ends midstream. Audio not required per user.
+
+Update: dense caption pass 02 subsequently recovered the style labels and five hero-fix instructions; see AY-REC-001-caption-pass-02.md. Earlier uncertainty about those captions is superseded by the new evidence.

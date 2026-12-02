@@ -1,0 +1,191 @@
+{
+  "property-hero": {
+    "ids": [
+      "AY-018",
+      "AY-019",
+      "AY-020",
+      "AY-021",
+      "AY-022",
+      "AY-023",
+      "T-010",
+      "T-011",
+      "T-012",
+      "T-009",
+      "T-013"
+    ],
+    "notes": "Property discovery recipe; use actual search, proof and accurate listing fields. Partial real-estate sequence only."
+  },
+  "hero-fixes": {
+    "ids": [
+      "T-009",
+      "T-013",
+      "T-014",
+      "T-015",
+      "T-016",
+      "T-017",
+      "AY-020",
+      "AY-051",
+      "AY-054"
+    ],
+    "notes": "Diagnose the defect before selecting a correction. Read D2 H01–H05."
+  },
+  "art-direction": {
+    "ids": [
+      "AY-001",
+      "AY-002",
+      "AY-008",
+      "AY-054",
+      "T-008",
+      "T-018",
+      "T-019",
+      "T-020",
+      "T-021",
+      "T-022",
+      "V-008"
+    ],
+    "notes": "Select one original visual style based on brief, not a mixture of all five."
+  },
+  "nature-palettes": {
+    "ids": [
+      "AY-047",
+      "AY-048",
+      "AY-049",
+      "AY-053",
+      "T-002"
+    ],
+    "notes": "Read knowledge/palettes.json for eight directly transcribed example palettes; preserve brand and check contrast.",
+    "palettes": true
+  },
+  "motion": {
+    "ids": [
+      "AY-004",
+      "AY-005",
+      "AY-032",
+      "AY-033",
+      "AY-035",
+      "AY-036",
+      "AY-057",
+      "AY-059",
+      "V-001",
+      "V-010",
+      "V-015"
+    ],
+    "notes": "Use scene states and purposeful motion. No verified exact duration, curve or trigger from the recording."
+  },
+  "handoff": {
+    "ids": [
+      "AY-003",
+      "AY-005",
+      "AY-006",
+      "AY-007",
+      "AY-083",
+      "T-003",
+      "V-014",
+      "V-018"
+    ],
+    "notes": "Describe each section, final/initial states, responsive variants, and verify real renders."
+  },
+  "design-system": {
+    "ids": [
+      "AY-041",
+      "AY-042",
+      "AY-050",
+      "AY-051",
+      "AY-052",
+      "AY-053",
+      "AY-054",
+      "AY-055",
+      "AY-056",
+      "AY-084"
+    ],
+    "notes": "Approved tokens take priority; AY-084 is secondary-index evidence, not exact creator sizes."
+  },
+  "conversion": {
+    "ids": [
+      "AY-018",
+      "AY-019",
+      "AY-020",
+      "AY-021",
+      "AY-022",
+      "AY-023",
+      "AY-024",
+      "AY-025",
+      "AY-026",
+      "AY-027",
+      "AY-028"
+    ],
+    "notes": "Primary action and relevant truthful proof; sequence is a contextual framework."
+  },
+  "service-site": {
+    "ids": [
+      "AY-001",
+      "AY-011",
+      "AY-012",
+      "AY-013",
+      "T-005",
+      "T-006",
+      "T-008",
+      "V-018",
+      "V-021"
+    ],
+    "notes": "Brief → sitemap → wireframes → brand → real service actions."
+  },
+  "proof": {
+    "ids": [
+      "AY-022",
+      "AY-026",
+      "AY-068",
+      "V-003",
+      "V-007",
+      "V-020",
+      "V-023",
+      "V-024"
+    ],
+    "notes": "Use verified work and metrics, never fabricate proof."
+  },
+  "components": {
+    "ids": [
+      "AY-038",
+      "AY-039",
+      "AY-041",
+      "AY-043",
+      "AY-075",
+      "AY-076",
+      "AY-077",
+      "AY-080",
+      "V-003",
+      "V-004",
+      "V-016"
+    ],
+    "notes": "Design real component behavior, states, responsiveness and accessible interactions."
+  },
+  "ux": {
+    "ids": [
+      "AY-060",
+      "AY-061",
+      "AY-063",
+      "AY-066",
+      "AY-067",
+      "AY-074",
+      "AY-075",
+      "AY-076",
+      "AY-077",
+      "V-021"
+    ],
+    "notes": "Prioritize task completion, familiar patterns and evidence."
+  },
+  "agency": {
+    "ids": [
+      "AY-045",
+      "AY-046",
+      "AY-078",
+      "AY-090",
+      "AY-091",
+      "T-001",
+      "T-004",
+      "T-005",
+      "T-008"
+    ],
+    "notes": "Acquisition and agency practices, not UI rules; do not promise results."
+  }
+}
