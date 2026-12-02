@@ -1,0 +1,22 @@
+{
+  "id": "AY-NEW",
+  "title": "",
+  "category": "",
+  "rule": "",
+  "rationale": "",
+  "trigger": "",
+  "exceptions": [],
+  "anti_patterns": [],
+  "evidence_kind": "observed_demo",
+  "evidence": [
+    {
+      "source_id": "",
+      "locator": ""
+    }
+  ],
+  "application": "",
+  "acceptance": "",
+  "limits": "",
+  "confidence": "unassessed",
+  "status": "candidate"
+}

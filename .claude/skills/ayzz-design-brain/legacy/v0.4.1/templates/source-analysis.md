@@ -1,0 +1,12 @@
+# Source [ID]
+- Original URL / evidence location / date / access status / inspected modalities:
+- Scope, length, sections/slides reviewed / missing:
+- Problem and intended outcome:
+- Evidence log (timestamp range or slide; creator-stated / observed / inferred; concise paraphrase; visual detail; confidence):
+- Decision rules and why:
+- Steps, tools, inputs, outputs:
+- Exceptions, anti-patterns, context:
+- Measured vs estimated design values:
+- Candidate principle IDs / duplicates / conflicts:
+- Original implementation adaptation and test:
+- Pending questions and needed evidence:
