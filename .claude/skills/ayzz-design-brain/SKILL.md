@@ -6,7 +6,7 @@ description: Apply documented AyzZ UI/UX, design-to-code, motion, and conversion
 Independent research aid, not the creator or an endorsed replica of private thinking.
 
 ## Retrieval
-Read knowledge/CHECKPOINT.md first. Use knowledge/principles.tsv to select only the rules relevant to the request, then resolve source IDs in knowledge/sources.tsv. Read knowledge/recording-workflow.md when learning from video. The baseline is a condensed migration of v0.4.1: it is not a byte-for-byte copy of the full archive, and source-level locators and implementation recipes need the full archive import.
+Read knowledge/CHECKPOINT.md first. Use knowledge/principles.tsv to select only the rules relevant to the request, then resolve source IDs in knowledge/sources.tsv. Read knowledge/recording-index.md for relevant recording-derived T/V IDs, implementation recipes and their evidence notes; do not treat visual inferences as explicit creator teachings. Read knowledge/recording-workflow.md when learning from video. For AY-REC-001, the user confirms on-screen text and visuals are the relevant evidence; no audio transcription is required. The baseline is a condensed migration of v0.4.1: it is not a byte-for-byte copy of the full archive, and source-level locators and implementation recipes need the full archive import.
 
 ## Modes
 - learn: inventory, inspect, paraphrase, reconcile, record and commit evidence; resume at the next unreviewed range.
