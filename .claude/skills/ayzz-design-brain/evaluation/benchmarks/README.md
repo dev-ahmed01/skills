@@ -24,3 +24,4 @@ and that the anti-pattern knowledge + mandatory visual review actually catch rea
 | 5 | Admin dashboard (same product, logged-in view) | Dense, dark sidebar + light content, no forced whitespace | 81/100 | Filters/search are static mockups |
 | 6 | Editorial long-form feature | Serif/sans pairing (T-022), drop cap, asymmetric "more" grid | 85/100 | Static mockup, no backend |
 | 7 | E-commerce product page | Olive/rust/slate, real client-side variant+cart interactivity | 86/100 | Client-side only, no real checkout |
+| 8 | Complex search/filter interface | Multi-facet filters, real faceted counts, empty state | 87/100 | Found+fixed a real stale-count bug in the empty-state path |

@@ -20,7 +20,12 @@ that didn't happen.
 3. Capture real screenshots at, at minimum: 1440px, 768px, and 390px. Add 1280px/1024px for
    anything with an intermediate layout change.
 4. Inspect meaningful interaction states (hover, focus, open/expanded, loading, error, empty)
-   where the component actually has them — not just the default resting state.
+   where the component actually has them — not just the default resting state. For anything
+   with real client-side logic (filters, search, variant selectors), deliberately trigger the
+   edge cases — an empty-result state, an incompatible filter combination, a boundary value —
+   not just a comfortable middle case. A filter-and-search page in this rebuild's benchmarks
+   had a real bug (stale facet counts) that only showed up when the result list hit zero; the
+   default/populated state looked completely correct.
 5. Compare against the retrieved evidence for this task: does the rendered result actually
    resemble the chosen art direction (`T-018`–`T-022` style definitions, `palettes.json`
    examples if used), or did implementation quietly default back to generic patterns from
