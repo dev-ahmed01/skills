@@ -1,11 +1,11 @@
 {
   "property-hero": {
-    "ids": ["AY-018", "AY-019", "AY-020", "AY-021", "AY-022", "AY-023", "T-010", "T-011", "T-012", "T-009", "T-013"],
+    "ids": ["AY-018", "AY-019", "AY-020", "AY-021", "AY-022", "AY-023", "T-010", "T-023", "T-009", "T-013", "T-011", "T-024"],
     "engineering": ["engineering/components.md", "engineering/composition.md"],
-    "notes": "Property discovery recipe; use actual search, proof and accurate listing fields. Partial real-estate sequence only."
+    "notes": "Property discovery recipe; hero search, real proof and accurate listing fields. Full visible eight-section overview in T-024; detailed explanation truncated. Hero-only scope takes priority."
   },
   "hero-fixes": {
-    "ids": ["T-009", "T-013", "T-014", "T-015", "T-016", "T-017", "AY-020", "AY-051", "AY-054"],
+    "ids": ["T-009", "T-013", "T-014", "T-015", "T-016", "T-017", "AY-020", "AY-051", "AY-054", "V-026"],
     "engineering": ["engineering/composition.md"],
     "notes": "Diagnose the defect before selecting a correction. Read D2 H01–H05."
   },
@@ -41,19 +41,24 @@
     "notes": "Primary action and relevant truthful proof; sequence is a contextual framework."
   },
   "service-site": {
-    "ids": ["AY-001", "AY-011", "AY-012", "AY-013", "T-005", "T-006", "T-008", "V-018", "V-021"],
+    "ids": ["AY-001", "AY-011", "AY-012", "AY-013", "T-005", "T-006", "T-008", "V-018", "V-021", "V-027"],
     "engineering": ["engineering/composition.md"],
     "notes": "Brief → sitemap → wireframes → brand → real service actions."
   },
   "proof": {
-    "ids": ["AY-022", "AY-026", "AY-068", "V-003", "V-007", "V-020", "V-023", "V-024"],
+    "ids": ["AY-022", "AY-026", "AY-068", "V-003", "V-007", "V-020", "V-023", "V-024", "T-023"],
     "engineering": ["engineering/components.md"],
     "notes": "Use verified work and metrics, never fabricate proof."
   },
   "components": {
-    "ids": ["AY-038", "AY-039", "AY-041", "AY-043", "AY-075", "AY-076", "AY-077", "AY-080", "V-003", "V-004", "V-016"],
+    "ids": ["AY-038", "AY-039", "AY-041", "AY-043", "AY-075", "AY-076", "AY-077", "AY-080", "V-003", "V-004", "V-016", "V-025"],
     "engineering": ["engineering/components.md"],
     "notes": "Design real component behavior, states, responsiveness and accessible interactions."
+  },
+  "property-page": {
+    "ids": ["T-024", "T-010", "T-011", "T-023", "AY-024", "AY-025", "AY-026", "AY-027", "V-021"],
+    "engineering": ["engineering/components.md", "engineering/composition.md"],
+    "notes": "Eight-section property-developer overview (Hero, Social Proof, Featured Projects, About, Process, Testimonials, FAQs, CTA), adapted to real project needs. Detailed ending not captured. Do not build unrelated sections during hero-only tasks."
   },
   "ux": {
     "ids": ["AY-060", "AY-061", "AY-063", "AY-066", "AY-067", "AY-074", "AY-075", "AY-076", "AY-077", "V-021"],

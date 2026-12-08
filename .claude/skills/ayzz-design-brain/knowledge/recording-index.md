@@ -1,5 +1,5 @@
 # Recording-derived implementation index
-AY-REC-001 — preliminary text and visual research, 2026-12-02. This index supplements the existing 91 source-linked principles. T IDs are readable text or visible documented practice; V IDs are visual inferences. Some entries corroborate existing principles; do not add all 46 to the baseline rule count. Use evidence notes for exact timestamps, context, limitations, and tests.
+AY-REC-001 — preliminary text and visual research, 2026-12-02. This index supplements the existing 91 source-linked principles. T IDs are readable text or visible documented practice; V IDs are visual inferences. Some entries corroborate existing principles; do not add all 51 to the baseline rule count. Use evidence notes for exact timestamps, context, limitations, and tests.
 
 Evidence files:
 - B1: recordings/AY-REC-001-batch-0001-0002.md
@@ -7,6 +7,7 @@ Evidence files:
 - B3: recordings/AY-REC-001-batch-0007-0016.md
 - D1: recordings/AY-REC-001-dense-pass-01.md — palettes and closer visual review
 - D2: recordings/AY-REC-001-caption-pass-02.md — direct on-screen instruction review
+- D3: recordings/AY-REC-001-targeted-pass-03.md — property overview and redesign review
 
 | ID | Category | Actionable adaptation | Evidence |
 |---|---|---|---|
@@ -21,7 +22,7 @@ Evidence files:
 | T-009 | Hero audit | Check missing focal point and visual imbalance before changing styling. | B3 R030 |
 | T-010 | Property hero | Communicate property variety, city/area, reason to choose and primary/secondary actions. | B3 R032 |
 | T-011 | Property cards | Include location, unit type, status and representative visual. | B3 R032 |
-| T-012 | Property architecture | Observed partial order: hero, social proof, featured projects, process. End of lesson not captured. | B3 R032 |
+| T-012 | Property architecture | Earlier detailed passage covers hero, proof, featured projects and process; the opening animation supplies the fuller sequence in T-024. Detailed ending not captured. | B3 R032 |
 | V-001 | Motion | Keep recognisable focal asset across scene changes. | B1 R001 |
 | V-002 | Architecture | Alternate expressive storytelling with functional product grids and trust. | B1 R001 |
 | V-003 | Components | Explore selectable testimonial avatars with readable active review. | B1 R001 |
@@ -58,6 +59,12 @@ Evidence files:
 | T-021 | Art direction | Cinematic style: darken the photograph and use one bright contrasting color for the remaining graphic elements. | D2 S04 |
 | T-022 | Art direction | Editorial style: pair a serif with a display typeface and layer the display composition behind the subject. | D2 S05 |
 
+| T-023 | Property proof | Use credible numerical proof where available; examples are unit count, years in market and awards won. Never invent proof. | D3 P01 |
+| T-024 | Property architecture | Full visible overview: hero, social proof, featured projects, about, process, testimonials, FAQs, CTA. Detailed explanation is truncated. | D3 P01 |
+| V-025 | Components | Replace repeated role-group rows with a compact role list and one brand-specific portrait composition while preserving information. | D3 P02 |
+| V-026 | Hero audit | Replace a vague promise with a concrete customer outcome and service context; concentrate focal imagery and separate competing proof cards when needed. | D3 P04 |
+| V-027 | Workflow | Revise the generated sitemap and section order before wireframing or styling; independently validate publication and performance. | D3 P03 |
+
 ## Execution recipes (independent engineering adaptations)
 ### Property discovery hero — T-010–012, AY-018–023
 1. Specify offering, geography, differentiator and desired next action. For listings, use actual search as primary action when suitable; secondary may be browse or consult, not an equally prominent duplicate.
@@ -86,3 +93,9 @@ Audit before choosing a treatment: clutter → remove and space; low impact → 
 
 ### Five-style art-direction study — T-018–022
 Keep the same licensed subject and content goal across five original composition variants: bold, minimal, brutalist, cinematic, editorial. Define palette, image treatment, type role, scale, whitespace, crop and overlap for each. Apply styles to display/art direction, not body text or essential controls. Pick one based on audience and brand; preserve legibility. Use knowledge/palettes.json for the creator's eight labelled nature palettes (32 colors), as optional examples rather than universal tokens.
+
+### Property marketplace page structure — T-010/011/023/024
+Use the eight-section overview as a contextual information architecture, not a mandatory template. Hero search is the primary task for a discovery website. Follow with genuine platform proof and usable property discovery. Add about, process, testimonials, FAQs and closing action where relevant. Avoid adding these sections to a hero-only change. Use verified inventory, not invented counts or awards. Test actual search, listing navigation and mobile readability.
+
+### Anti-generic redesign diagnostic — V-025/026/027, T-009/013
+Identify repeated low-information structures, unclear promises, competing focal points and premature styling. Keep all useful content; compact repeated groups; establish a concrete offer, coherent hierarchy and real brand visuals. Revise sitemap before wireframes only when page scope permits. Compare actual renders and test task completion before release.

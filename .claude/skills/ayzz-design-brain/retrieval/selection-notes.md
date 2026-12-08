@@ -1,9 +1,10 @@
 # How retrieval mixes evidence and engineering knowledge
 
 `retrieval/packs.json` replaces the old `knowledge/retrieval-packs.json` (moved, not
-duplicated — same 13 original packs preserved verbatim, 10 project-category packs added:
-`saas`, `dashboard`, `ecommerce`, `editorial`, `luxury`, `minimalist`, `portfolio`, `mobile`,
-`educational`, `corporate`).
+duplicated — the 14 original packs preserved, including `property-page` added by a parallel
+evidence update on `origin/main` the same day this rebuild merged in, plus 10 project-category
+packs added here: `saas`, `dashboard`, `ecommerce`, `editorial`, `luxury`, `minimalist`,
+`portfolio`, `mobile`, `educational`, `corporate` — 24 packs total).
 
 Each pack has two kinds of content, and they must not be presented as the same kind of
 claim:

@@ -20,14 +20,20 @@ by project category and task shape, then run `node scripts/retrieve.mjs --list` 
 records by default; raise `--limit` only when the task genuinely needs it). Every pack always
 includes `engineering/anti-patterns.md` — read it even when the task feels simple. If Node is
 unavailable, select the same IDs manually from `retrieval/packs.json` and read the listed
-`engineering/*.md` files directly. Read `knowledge/recording-index.md` for `T-*`/`V-*` IDs and
+`engineering/*.md` files directly. Read `knowledge/recording-index.md` for `T-*`/`V-*` IDs
+(including the fuller real-estate/property-developer overview and redesign evidence in D3) and
 `knowledge/recording-workflow.md` when learning from video; for AY-REC-001 the user confirms
 on-screen text/visuals are the relevant evidence, no audio transcription required. Historical
 detailed principles, 15 earlier recipes, evaluation cases and templates are preserved under
 `legacy/v0.4.1/` — consult only the applicable AY IDs/recipes; `CHECKPOINT.md` supersedes
 historic coverage statements. Read `knowledge/palettes.json` only when palette selection is
-relevant. Do not treat project-specific examples (recording evidence or engineering-layer
-exceptions) as universal prescriptions.
+relevant. **Run retrieval from the installed skill directory, not the target website's working
+directory** — e.g. `node "${CLAUDE_SKILL_DIR}/scripts/retrieve.mjs" --pack <name>` — and never
+switch the project's working directory to this knowledge repository to edit website code. When
+implementing against a specific known project (not a fresh build), follow
+`knowledge/project-execution.md` for that project's verified repo/workflow details before
+touching anything. Do not treat project-specific examples (recording evidence or
+engineering-layer exceptions) as universal prescriptions.
 
 ## Modes
 - **learn**: inventory, inspect, paraphrase, reconcile, record and commit AyzZ evidence per

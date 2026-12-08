@@ -57,10 +57,16 @@ check('anti-patterns.md is always included regardless of pack', () => {
   }
 });
 
-check('property-hero retrieves T-010, T-011, T-012', () => {
+check('property-hero retrieves T-010, T-011, T-023, T-024 (targeted pass 03 evidence)', () => {
   const out = run(['--pack', 'property-hero', '--limit', '40']);
   const ids = out.selected.map((r) => r.id);
-  for (const id of ['T-010', 'T-011', 'T-012']) assert.ok(ids.includes(id), `missing ${id}`);
+  for (const id of ['T-010', 'T-011', 'T-023', 'T-024']) assert.ok(ids.includes(id), `missing ${id}`);
+});
+
+check('property-page carries the full eight-section overview evidence', () => {
+  const out = run(['--pack', 'property-page', '--limit', '40']);
+  const ids = out.selected.map((r) => r.id);
+  for (const id of ['T-024', 'T-010', 'T-011', 'T-023']) assert.ok(ids.includes(id), `missing ${id}`);
 });
 
 check('hero-fixes carries direct on-screen evidence T-013..T-017', () => {
