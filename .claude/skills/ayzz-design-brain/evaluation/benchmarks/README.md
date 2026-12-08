@@ -21,3 +21,4 @@ and that the anti-pattern knowledge + mandatory visual review actually catch rea
 | 2 | Premium corporate homepage | Cinematic (T-021) + single amber accent | 81/100 | Mobile nav hidden with no alternative (found, fixed) |
 | 3 | Minimalist product landing | Minimal (T-019), no accent color at all | 83/100 | Static mockup, no backend |
 | 4 | SaaS homepage | Slate/teal, drawn product preview, justified pricing emphasis | 80/100 | Preview tabs are visually tab-like but non-interactive |
+| 5 | Admin dashboard (same product, logged-in view) | Dense, dark sidebar + light content, no forced whitespace | 81/100 | Filters/search are static mockups |
