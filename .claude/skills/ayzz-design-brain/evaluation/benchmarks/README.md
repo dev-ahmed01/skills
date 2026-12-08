@@ -22,3 +22,4 @@ and that the anti-pattern knowledge + mandatory visual review actually catch rea
 | 3 | Minimalist product landing | Minimal (T-019), no accent color at all | 83/100 | Static mockup, no backend |
 | 4 | SaaS homepage | Slate/teal, drawn product preview, justified pricing emphasis | 80/100 | Preview tabs are visually tab-like but non-interactive |
 | 5 | Admin dashboard (same product, logged-in view) | Dense, dark sidebar + light content, no forced whitespace | 81/100 | Filters/search are static mockups |
+| 6 | Editorial long-form feature | Serif/sans pairing (T-022), drop cap, asymmetric "more" grid | 85/100 | Static mockup, no backend |

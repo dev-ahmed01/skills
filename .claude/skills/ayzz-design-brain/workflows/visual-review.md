@@ -33,6 +33,19 @@ that didn't happen.
 8. Confirm functionality survived the visual changes (the things that worked before still
    work — forms submit, nav still navigates, etc.).
 
+## Known false-positive: full-page screenshot stitching artifacts
+
+On long pages, a full-page screenshot can show faint ghost text or image content from a
+different scroll position bled into an unrelated section (observed during this rebuild's
+benchmarking: text from a footer grid appearing faintly inside a hero image box, reproducible
+across repeated full-page captures of the same unchanged page). This is a capture-time
+compositing artifact in the browser tool, not a CSS/layout bug in the page. Before reporting
+a visual defect that looks like misplaced or overlapping content with no plausible CSS cause,
+re-check it with a normal (non-full-page) viewport screenshot scrolled to that exact region —
+if the artifact disappears, it was a stitching glitch, not a real defect. Don't silently
+assume this on every odd-looking screenshot; only invoke it when you've actually re-verified
+with a viewport-only capture, and say so.
+
 ## Output
 
 State plainly: which viewports were actually captured, what was found, what was fixed, and
