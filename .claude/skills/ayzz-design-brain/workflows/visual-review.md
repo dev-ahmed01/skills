@@ -46,6 +46,15 @@ if the artifact disappears, it was a stitching glitch, not a real defect. Don't 
 assume this on every odd-looking screenshot; only invoke it when you've actually re-verified
 with a viewport-only capture, and say so.
 
+A second, complementary check for anything that merely *looks* clipped at an edge (text
+sitting flush against a boundary, ambiguous in a screenshot alone): measure it in the DOM
+(`browser_evaluate`, `el.getBoundingClientRect()` and `el.scrollWidth > el.clientWidth`)
+before calling it a defect. Observed during this rebuild: a product-page option label looked
+cut off at the exact right edge of a 390px screenshot; DOM measurement showed
+`scrollWidthOverflow: false` and the element's right edge exactly at the viewport width — it
+fit, it wasn't clipped. Treat a screenshot as the trigger to investigate, not the final
+verdict, when the apparent defect is "something touching an edge."
+
 ## Output
 
 State plainly: which viewports were actually captured, what was found, what was fixed, and
