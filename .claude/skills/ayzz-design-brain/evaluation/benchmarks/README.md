@@ -25,3 +25,4 @@ and that the anti-pattern knowledge + mandatory visual review actually catch rea
 | 6 | Editorial long-form feature | Serif/sans pairing (T-022), drop cap, asymmetric "more" grid | 85/100 | Static mockup, no backend |
 | 7 | E-commerce product page | Olive/rust/slate, real client-side variant+cart interactivity | 86/100 | Client-side only, no real checkout |
 | 8 | Complex search/filter interface | Multi-facet filters, real faceted counts, empty state | 87/100 | Found+fixed a real stale-count bug in the empty-state path |
+| 9 | Mobile-first interface | Thumb-zone nav, large touch targets, centers as a phone frame above 520px | 88/100 | Found+fixed decorative nav, then fixed a clone/duplicate-ID bug in that fix itself |

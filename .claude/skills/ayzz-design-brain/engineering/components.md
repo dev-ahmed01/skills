@@ -26,6 +26,18 @@ anti-pattern it's prone to (full detail in `engineering/anti-patterns.md`).
 | Loading states | Signal real progress/wait | Skeletons matching actual layout, not a generic spinner on structured content | Spinner used where a skeleton would preserve layout stability |
 | Error states | Let the user recover | Specific message, a real retry/alternate action | Generic "Something went wrong" with no path forward |
 
+## When a component's content moves between views (tabs, saved/favorites lists, drag targets)
+
+Move the real DOM node (or the real data-bound component instance) between containers; never
+duplicate it via `innerHTML`/`outerHTML` cloning to "show it in two places." A clone has no
+event listeners and, if it keeps the original's `id`, produces duplicate IDs that break
+`document.getElementById` and any `querySelector` or automation tooling relying on uniqueness.
+Observed during this rebuild's benchmarking (`evaluation/benchmarks/09-mobile-first.md`): a
+"Saved" tab was first implemented by cloning favorited rows into it, which both broke the
+clone's star button (dead, no listener) and produced two `id="mainFav"` elements. Anchor each
+movable node's original position with a comment node (or just remember its parent) and move
+the real element there and back as the active view changes.
+
 ## Applying this table
 
 1. Before adding any component, state its functional purpose in one sentence. If the
