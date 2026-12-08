@@ -17,7 +17,27 @@
 - Added `tests/test_retrieval.mjs`: turns the previously-narrated retrieval checks into a real, passing, runnable regression test; also validates the new packs/engineering references and the merged evidence IDs. `scripts/validate.py` still passes unchanged (91 principles, 64 sources).
 - `legacy/v0.4.1/**` and all `knowledge/` evidence content (principles.tsv, sources.tsv, recording-index.md, palettes.json, recordings/, project-execution.md) untouched/preserved from the parallel update.
 - Noted via `knowledge/project-execution.md`: there is a real, separate website repo (`dev-ahmed01/Clone`, live at skillsalazar.com, deployed via a Contabo GitHub Actions workflow). This skills repo is knowledge only — it does not contain that website's code and this rebuild did not touch it. Any future "implement/upgrade/deploy" request against that real site is a separate, explicitly-scoped engagement in that repo, not an extension of this one.
-- User has a Google Drive folder of extracted AyzZ videos they consider better/more source material. Confirmed it requires Google sign-in (not publicly fetchable); a Google Drive MCP connector is available in this environment but requires the user to run `/mcp` and authenticate interactively — not completed yet. Treat as a scoped, checkpointed follow-up: attempt auth next session, and if it reveals material not already covered by AY-REC-001, log it here and process it under the existing resumable `recording-workflow.md` process rather than assuming it supersedes what's already recorded.
+## Google Drive follow-up — resolved, partially — 2026-12-08
+User authenticated the Google Drive connector (`/mcp` → "claude.ai Google Drive"). Inspected
+the folder: it is **the same AY-REC-001 recording**, not new/different source material —
+16 numbered batch folders (0001-0016), each with a `clip.mp4` and a `frames/` folder of
+original-resolution 2-second samples, structurally identical to and consistent in count with
+the already-indexed local `prepare_recording.py` output (16 clips, ~959 frames total). This
+is the user's own backup/access copy, not a separate recording.
+Spot-checked batch 0001 (frames 1-23, t=0-44s), the start of the recording and the one range
+never touched by any prior pass (batch-review, dense-pass-01, caption-pass-02, or
+targeted-pass-03 all sampled later batches). Found one substantive, previously-unindexed
+case-study clip (a luxury skincare e-commerce brief: competitor analysis → research moodboard
+→ "Colors & Fonts" deliverable slide → sitemap slide → built result) and recorded it as
+`knowledge/recordings/AY-REC-001-drive-pass-04.md` — new IDs `T-025`, `T-026`, `T-027`,
+`V-028`, wired into the `ecommerce`, `design-system`, and `service-site` retrieval packs and
+covered by a new `tests/test_retrieval.mjs` check.
+**Honest scope statement**: this was a bounded spot-check (23 of ~959 frames, under 2.5%),
+not a resumed dense pass. The remaining frames in batch 0001 (24-59) and all of batches 0002,
+0005, 0008, 0010-0014 (the ranges no prior pass covered) are still unreviewed. A full dense
+pass across all 16 batches remains the same "pending" item already on record below, now
+confirmed accessible via Drive as an alternative to local ffmpeg processing — not a new
+requirement, just a note that the access blocker is gone.
 - Benchmark sweep complete: all 10 project categories from the original benchmark brief
   (property/accommodation, premium corporate, minimalist product, SaaS, admin dashboard,
   editorial, e-commerce, complex search/filter, mobile-first, scoped component redesign) each

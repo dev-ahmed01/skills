@@ -31,9 +31,9 @@
     "notes": "Describe each section, final/initial states, responsive variants, and verify real renders."
   },
   "design-system": {
-    "ids": ["AY-041", "AY-042", "AY-050", "AY-051", "AY-052", "AY-053", "AY-054", "AY-055", "AY-056", "AY-084"],
+    "ids": ["AY-041", "AY-042", "AY-050", "AY-051", "AY-052", "AY-053", "AY-054", "AY-055", "AY-056", "AY-084", "T-026"],
     "engineering": ["engineering/typography.md", "engineering/composition.md"],
-    "notes": "Approved tokens take priority; AY-084 is secondary-index evidence, not exact creator sizes."
+    "notes": "Approved tokens take priority; AY-084 is secondary-index evidence, not exact creator sizes. T-026 is the observed deliverable format (a numbered Colors & Fonts slide), not a required artifact."
   },
   "conversion": {
     "ids": ["AY-018", "AY-019", "AY-020", "AY-021", "AY-022", "AY-023", "AY-024", "AY-025", "AY-026", "AY-027", "AY-028"],
@@ -41,9 +41,9 @@
     "notes": "Primary action and relevant truthful proof; sequence is a contextual framework."
   },
   "service-site": {
-    "ids": ["AY-001", "AY-011", "AY-012", "AY-013", "T-005", "T-006", "T-008", "V-018", "V-021", "V-027"],
+    "ids": ["AY-001", "AY-011", "AY-012", "AY-013", "T-005", "T-006", "T-008", "V-018", "V-021", "V-027", "T-025", "V-028"],
     "engineering": ["engineering/composition.md"],
-    "notes": "Brief → sitemap → wireframes → brand → real service actions."
+    "notes": "Brief → sitemap → wireframes → brand → real service actions. T-025/V-028 add a concrete competitor-analysis-then-moodboard research sequence."
   },
   "proof": {
     "ids": ["AY-022", "AY-026", "AY-068", "V-003", "V-007", "V-020", "V-023", "V-024", "T-023"],
@@ -81,9 +81,9 @@
     "notes": "Admin dashboards and complex operational software. Density is a feature here — justify whitespace, don't force it. See components.md dashboard/table rows and composition.md 'density as brand promise'."
   },
   "ecommerce": {
-    "ids": ["AY-018", "AY-019", "AY-020", "AY-021", "AY-022", "AY-023", "AY-080", "V-004", "V-005"],
+    "ids": ["AY-018", "AY-019", "AY-020", "AY-021", "AY-022", "AY-023", "AY-080", "V-004", "V-005", "T-025", "T-027"],
     "engineering": ["engineering/components.md", "engineering/anti-patterns.md"],
-    "notes": "Product cards, pricing and real variant/state coordination; never fabricate reviews, stock counts or urgency badges."
+    "notes": "Product cards, pricing and real variant/state coordination; never fabricate reviews, stock counts or urgency badges. T-027 is one project's actual sitemap (Home/Hero/Highlighted Benefits/All Products Grid/Reviews/Trust Section/Newsletter Signup) — a starting checklist, not a template to force onto every brief."
   },
   "editorial": {
     "ids": ["AY-024", "AY-028", "AY-030", "T-022", "V-022", "V-013"],

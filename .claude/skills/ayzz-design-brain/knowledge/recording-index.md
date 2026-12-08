@@ -1,5 +1,5 @@
 # Recording-derived implementation index
-AY-REC-001 — preliminary text and visual research, 2026-12-02. This index supplements the existing 91 source-linked principles. T IDs are readable text or visible documented practice; V IDs are visual inferences. Some entries corroborate existing principles; do not add all 51 to the baseline rule count. Use evidence notes for exact timestamps, context, limitations, and tests.
+AY-REC-001 — preliminary text and visual research, 2026-12-02 (drive pass 04 added 2026-12-08). This index supplements the existing 91 source-linked principles. T IDs are readable text or visible documented practice; V IDs are visual inferences. Some entries corroborate existing principles; do not add all of them to the baseline rule count. Use evidence notes for exact timestamps, context, limitations, and tests.
 
 Evidence files:
 - B1: recordings/AY-REC-001-batch-0001-0002.md
@@ -8,6 +8,7 @@ Evidence files:
 - D1: recordings/AY-REC-001-dense-pass-01.md — palettes and closer visual review
 - D2: recordings/AY-REC-001-caption-pass-02.md — direct on-screen instruction review
 - D3: recordings/AY-REC-001-targeted-pass-03.md — property overview and redesign review
+- D4: recordings/AY-REC-001-drive-pass-04.md — luxury skincare e-commerce case-study clip (via the user's Google Drive backup of the same prepared-batches output; batch 0001, t=0-44s, previously unreviewed)
 
 | ID | Category | Actionable adaptation | Evidence |
 |---|---|---|---|
@@ -64,6 +65,11 @@ Evidence files:
 | V-025 | Components | Replace repeated role-group rows with a compact role list and one brand-specific portrait composition while preserving information. | D3 P02 |
 | V-026 | Hero audit | Replace a vague promise with a concrete customer outcome and service context; concentrate focal imagery and separate competing proof cards when needed. | D3 P04 |
 | V-027 | Workflow | Revise the generated sitemap and section order before wireframing or styling; independently validate publication and performance. | D3 P03 |
+
+| T-025 | E-commerce discovery | Perform competitor analysis as an explicit, named research step (paper or digital), separate from general mood references, before opening a design tool. | D4 P01 |
+| T-026 | Style deliverable | Present typography and color as a dedicated, numbered "Colors & Fonts" deliverable (primary typeface + heading treatment shown together) before layout work. | D4 P01 |
+| T-027 | E-commerce sitemap | One project's actual e-commerce section order: Home, Hero Section, Highlighted Benefits, All Products Grid, Reviews, Trust Section, Newsletter Signup. A starting checklist to adapt, not a universal template. | D4 P01 |
+| V-028 | Research workflow | A moodboard/competitor-screenshot browsing stage appears as its own step, distinct from and after handwritten competitor analysis. | D4 P01 |
 
 ## Execution recipes (independent engineering adaptations)
 ### Property discovery hero — T-010–012, AY-018–023

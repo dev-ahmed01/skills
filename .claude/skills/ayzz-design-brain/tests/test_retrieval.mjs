@@ -69,6 +69,15 @@ check('property-page carries the full eight-section overview evidence', () => {
   for (const id of ['T-024', 'T-010', 'T-011', 'T-023']) assert.ok(ids.includes(id), `missing ${id}`);
 });
 
+check('drive-pass-04 evidence (T-025/026/027, V-028) resolves in ecommerce/design-system/service-site', () => {
+  const ecommerce = run(['--pack', 'ecommerce', '--limit', '40']).selected.map((r) => r.id);
+  for (const id of ['T-025', 'T-027']) assert.ok(ecommerce.includes(id), `ecommerce missing ${id}`);
+  const designSystem = run(['--pack', 'design-system', '--limit', '40']).selected.map((r) => r.id);
+  assert.ok(designSystem.includes('T-026'), 'design-system missing T-026');
+  const serviceSite = run(['--pack', 'service-site', '--limit', '40']).selected.map((r) => r.id);
+  for (const id of ['T-025', 'V-028']) assert.ok(serviceSite.includes(id), `service-site missing ${id}`);
+});
+
 check('hero-fixes carries direct on-screen evidence T-013..T-017', () => {
   const out = run(['--pack', 'hero-fixes', '--limit', '40']);
   const ids = out.selected.map((r) => r.id);
