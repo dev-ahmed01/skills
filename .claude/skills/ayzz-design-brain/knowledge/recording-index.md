@@ -9,6 +9,7 @@ Evidence files:
 - D2: recordings/AY-REC-001-caption-pass-02.md — direct on-screen instruction review
 - D3: recordings/AY-REC-001-targeted-pass-03.md — property overview and redesign review
 - D4: recordings/AY-REC-001-drive-pass-04.md — luxury skincare e-commerce case-study clip (via the user's Google Drive backup of the same prepared-batches output; batch 0001, t=0-44s, previously unreviewed)
+- D5: recordings/AY-REC-001-drive-pass-05.md — visual-signature sweep across batches 0002/0005/0008/0012/0014 (reference-brand calibration, real-number proof, decorative pull-quotes, organic process lines, conceptual hero imagery, pinned proof cards, single-word emphasis)
 
 | ID | Category | Actionable adaptation | Evidence |
 |---|---|---|---|
@@ -70,6 +71,14 @@ Evidence files:
 | T-026 | Style deliverable | Present typography and color as a dedicated, numbered "Colors & Fonts" deliverable (primary typeface + heading treatment shown together) before layout work. | D4 P01 |
 | T-027 | E-commerce sitemap | One project's actual e-commerce section order: Home, Hero Section, Highlighted Benefits, All Products Grid, Reviews, Trust Section, Newsletter Signup. A starting checklist to adapt, not a universal template. | D4 P01 |
 | V-028 | Research workflow | A moodboard/competitor-screenshot browsing stage appears as its own step, distinct from and after handwritten competitor analysis. | D4 P01 |
+
+| T-028 | Brand calibration | Ask for real comparable/aspirational brand names to calibrate "personality," then produce a named, exact-hex, role-labeled palette (e.g. "Action Orange #FF6420") as a formal deliverable. | D5 P01 |
+| T-029 | Proof integrity | When showing real performance numbers, pair each with specific context (time window, channel, basis) and state plainly that the figures are real. | D5 P02 |
+| T-030 | Pull-quote treatment | Set a single testimonial/philosophy statement in italic serif framed by oversized decorative parenthesis marks, visually separated from body copy. | D5 P03 |
+| V-029 | Process visual | An organic, winding (occasionally looping) connector line between numbered process steps, instead of a straight line — a more playful variant of V-020. | D5 P04 |
+| V-030 | Hero concept | The hero visual is a constructed metaphor directly embodying the brand's value proposition (a hoisted shipping container for "Delivery"; a tape-wrapped figure labelled "ADVERTISEMENT" for an ad agency), not generic stock imagery. | D5 P05 |
+| V-031 | Proof presentation | Proof/stat callouts float as small, individually-rotated pinned-note cards over a dark hero background, not a uniform stat bar. | D5 P06 |
+| V-032 | Typographic emphasis | Exactly one word (or part of one word) in a headline/statement gets a distinct treatment — italic, or a partial color change — as the sole emphasis device; the rest stays plain weight. | D5 P07 |
 
 ## Execution recipes (independent engineering adaptations)
 ### Property discovery hero — T-010–012, AY-018–023

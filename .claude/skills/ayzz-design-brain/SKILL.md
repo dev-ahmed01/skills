@@ -14,8 +14,14 @@ gap. Treat them as mandatory steps for any non-trivial `design`/`build`/`audit`,
 reading.
 
 ## Retrieval
-Read `knowledge/CHECKPOINT.md` first. Pick retrieval packs per `retrieval/selection-notes.md`
-by project category and task shape, then run `node scripts/retrieve.mjs --list` and
+Read `knowledge/CHECKPOINT.md` first. If the request is to design something "like AyzZ" or
+gives no specific direction, start with the `ayzz-signature` pack and
+`retrieval/ayzz-style-guide.md` — it's the concrete worked recipe (reference-brand
+calibration, a named hex palette, one of the five styles, a conceptual hero metaphor, real
+proof numbers, at most one signature flourish) that actually makes output resemble the
+creator's real work, not just avoid being generic. Otherwise pick retrieval packs per
+`retrieval/selection-notes.md` by project category and task shape, then run
+`node scripts/retrieve.mjs --list` and
 `node scripts/retrieve.mjs --pack <name> [--pack <name2>]` from the skill directory (cap 12
 records by default; raise `--limit` only when the task genuinely needs it). Every pack always
 includes `engineering/anti-patterns.md` — read it even when the task feels simple. If Node is

@@ -4,7 +4,7 @@
 duplicated — the 14 original packs preserved, including `property-page` added by a parallel
 evidence update on `origin/main` the same day this rebuild merged in, plus 10 project-category
 packs added here: `saas`, `dashboard`, `ecommerce`, `editorial`, `luxury`, `minimalist`,
-`portfolio`, `mobile`, `educational`, `corporate` — 24 packs total).
+`portfolio`, `mobile`, `educational`, `corporate`, plus `ayzz-signature` — 25 packs total).
 
 Each pack has two kinds of content, and they must not be presented as the same kind of
 claim:
@@ -20,9 +20,14 @@ claim:
 
 ## Choosing packs for a request
 
-1. Identify the project category (SaaS, dashboard, e-commerce, editorial, luxury, minimalist,
-   portfolio, mobile, educational, corporate, real estate/property, agency/service, generic
-   conversion) and pull the matching category pack(s).
+0. If the request is specifically to "design like AyzZ" / match the creator's own style (not
+   just "design something good"), pull `ayzz-signature` first and read
+   `retrieval/ayzz-style-guide.md` — it's the worked sequence (reference-brand calibration →
+   named hex palette → one of the five styles → a conceptual hero metaphor → real proof
+   numbers → at most one signature flourish), not just a pile of IDs to skim.
+1. Otherwise, identify the project category (SaaS, dashboard, e-commerce, editorial, luxury,
+   minimalist, portfolio, mobile, educational, corporate, real estate/property, agency/service,
+   generic conversion) and pull the matching category pack(s).
 2. Add a task-shaped pack on top when relevant: `hero-fixes` when diagnosing a specific
    defect, `motion` when designing interaction states, `handoff` when preparing a build spec,
    `proof`/`conversion` when the page's job is to convert, `design-system` when establishing

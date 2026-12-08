@@ -5,7 +5,7 @@
     "notes": "Property discovery recipe; hero search, real proof and accurate listing fields. Full visible eight-section overview in T-024; detailed explanation truncated. Hero-only scope takes priority."
   },
   "hero-fixes": {
-    "ids": ["T-009", "T-013", "T-014", "T-015", "T-016", "T-017", "AY-020", "AY-051", "AY-054", "V-026"],
+    "ids": ["T-009", "T-013", "T-014", "T-015", "T-016", "T-017", "AY-020", "AY-051", "AY-054", "V-026", "V-030", "V-032"],
     "engineering": ["engineering/composition.md"],
     "notes": "Diagnose the defect before selecting a correction. Read D2 H01–H05."
   },
@@ -13,6 +13,12 @@
     "ids": ["AY-001", "AY-002", "AY-008", "AY-054", "T-008", "T-018", "T-019", "T-020", "T-021", "T-022", "V-008"],
     "engineering": ["engineering/composition.md", "engineering/typography.md"],
     "notes": "Select one original visual style based on brief, not a mixture of all five."
+  },
+  "ayzz-signature": {
+    "ids": ["T-013", "T-014", "T-015", "T-016", "T-017", "T-018", "T-019", "T-020", "T-021", "T-022", "T-028", "T-029", "T-030", "V-029", "V-030", "V-031", "V-032", "V-024"],
+    "engineering": ["engineering/composition.md", "engineering/typography.md"],
+    "notes": "The default pack for 'design like AyzZ' requests with no other specific direction given. Concrete, recognizable techniques observed across real client work: pick ONE five-style direction (T-018–022), one conceptual hero metaphor (V-030) not generic stock imagery, a named exact-hex palette calibrated against real reference brands (T-028), real transparently-stated proof numbers if any (T-029, never fabricated), and at most one signature flourish from pull-quote brackets (T-030), an organic process line (V-029), pinned proof cards (V-031), or single-word emphasis (V-032) — do not stack all of them onto one page. See retrieval/ayzz-style-guide.md for the full worked guide.",
+    "palettes": true
   },
   "nature-palettes": {
     "ids": ["AY-047", "AY-048", "AY-049", "AY-053", "T-002"],
@@ -31,9 +37,9 @@
     "notes": "Describe each section, final/initial states, responsive variants, and verify real renders."
   },
   "design-system": {
-    "ids": ["AY-041", "AY-042", "AY-050", "AY-051", "AY-052", "AY-053", "AY-054", "AY-055", "AY-056", "AY-084", "T-026"],
+    "ids": ["AY-041", "AY-042", "AY-050", "AY-051", "AY-052", "AY-053", "AY-054", "AY-055", "AY-056", "AY-084", "T-026", "T-028"],
     "engineering": ["engineering/typography.md", "engineering/composition.md"],
-    "notes": "Approved tokens take priority; AY-084 is secondary-index evidence, not exact creator sizes. T-026 is the observed deliverable format (a numbered Colors & Fonts slide), not a required artifact."
+    "notes": "Approved tokens take priority; AY-084 is secondary-index evidence, not exact creator sizes. T-026 is the observed deliverable format (a numbered Colors & Fonts slide); T-028 is the reference-brand-to-named-hex-palette method, not a required artifact."
   },
   "conversion": {
     "ids": ["AY-018", "AY-019", "AY-020", "AY-021", "AY-022", "AY-023", "AY-024", "AY-025", "AY-026", "AY-027", "AY-028"],
@@ -46,9 +52,9 @@
     "notes": "Brief → sitemap → wireframes → brand → real service actions. T-025/V-028 add a concrete competitor-analysis-then-moodboard research sequence."
   },
   "proof": {
-    "ids": ["AY-022", "AY-026", "AY-068", "V-003", "V-007", "V-020", "V-023", "V-024", "T-023"],
+    "ids": ["AY-022", "AY-026", "AY-068", "V-003", "V-007", "V-020", "V-023", "V-024", "T-023", "T-029", "V-031"],
     "engineering": ["engineering/components.md"],
-    "notes": "Use verified work and metrics, never fabricate proof."
+    "notes": "Use verified work and metrics, never fabricate proof. T-029/V-031 add: pair real numbers with specific context and state they're real; pinned-note card styling is optional flavor, not required."
   },
   "components": {
     "ids": ["AY-038", "AY-039", "AY-041", "AY-043", "AY-075", "AY-076", "AY-077", "AY-080", "V-003", "V-004", "V-016", "V-025"],

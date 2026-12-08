@@ -54,3 +54,27 @@ requirement, just a note that the access blocker is gone.
   DOM measurement), and a stale browser HTTP cache serving pre-edit markup.
 - Deliberately not attempted: deployment of any build (none of these are real client work;
   see the `project-execution.md` note on the separate live site above).
+
+## Visual-signature sweep and "design like AyzZ" guide — 2026-12-08 (same day, follow-up)
+User asked explicitly to be able to "design like ayzz" using this skill, now that Drive
+access works. Ran a second, broader bounded sweep: 6 frames at ~20s spacing across each of 5
+previously-untouched batches (0002, 0005, 0008, 0012, 0014) — 7 of ~660 frames in those
+batches, still a small fraction, but this time deliberately looking for concrete visual
+technique rather than process/workflow. Found real, recognizable, repeated signature moves
+across actual client work (a logistics brand, an ad agency, others) — recorded as
+`knowledge/recordings/AY-REC-001-drive-pass-05.md`, new IDs `T-028`-`T-030` and
+`V-029`-`V-032`: reference-brand-to-named-hex-palette calibration, transparently-real proof
+numbers, decorative bracket pull-quotes, organic winding process lines, conceptual/surreal
+hero imagery that embodies the value prop, pinned-note proof cards, and single-word emphasis
+via italic or partial color.
+Synthesized all of it (plus the existing five-style and hero-fix evidence) into
+`retrieval/ayzz-style-guide.md` — a practical, ordered recipe, not just another pile of IDs —
+and added a new `ayzz-signature` retrieval pack (25 packs total now) that `SKILL.md` and
+`workflows/new-design.md` now point to first whenever a request asks for AyzZ's own style
+specifically, or gives no other direction. The guide explicitly warns against stacking every
+signature flourish onto one page — picking all of them at once is its own new way to look
+formulaic.
+**Honest scope statement, again**: batches 0003, 0004, 0006, 0007, 0010, 0011, 0013 remain
+completely unsampled; the ~650 unsampled frames across the batches that were touched are still
+open. This is a second targeted sweep, not a dense pass, and should not be read as broader
+coverage than that.

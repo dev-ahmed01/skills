@@ -69,6 +69,15 @@ check('property-page carries the full eight-section overview evidence', () => {
   for (const id of ['T-024', 'T-010', 'T-011', 'T-023']) assert.ok(ids.includes(id), `missing ${id}`);
 });
 
+check('ayzz-signature pack resolves and carries the five styles plus new signature IDs', () => {
+  const out = run(['--pack', 'ayzz-signature', '--limit', '40']);
+  const ids = out.selected.map((r) => r.id);
+  for (const id of ['T-018', 'T-019', 'T-020', 'T-021', 'T-022', 'T-028', 'T-029', 'T-030', 'V-029', 'V-030', 'V-031', 'V-032']) {
+    assert.ok(ids.includes(id), `ayzz-signature missing ${id}`);
+  }
+  assert.equal(out.include_palettes, true, 'ayzz-signature should enable palettes');
+});
+
 check('drive-pass-04 evidence (T-025/026/027, V-028) resolves in ecommerce/design-system/service-site', () => {
   const ecommerce = run(['--pack', 'ecommerce', '--limit', '40']).selected.map((r) => r.id);
   for (const id of ['T-025', 'T-027']) assert.ok(ecommerce.includes(id), `ecommerce missing ${id}`);

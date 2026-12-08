@@ -27,11 +27,16 @@ directory (or read `retrieval/packs.json` + `knowledge/*` manually if Node is un
 
 ## 3. Art direction (substantial new work only)
 
-Before building, briefly consider 2–3 plausible directions (not just the most dramatic one):
-brand alignment, typography strategy, layout character, color strategy, density, emotional
-register. Pick the one that best serves this project's actual audience and purpose — a
-premium corporate site and a playful consumer app should not converge on the same answer.
-Don't expose this exploration to the user as deliverable output unless they asked for
+If the request is specifically to design "like AyzZ," follow `retrieval/ayzz-style-guide.md`
+as the direction itself — it already is the worked sequence (reference brands → named palette
+→ one of the five styles → conceptual hero metaphor → real proof → one flourish), not just
+background reading.
+
+Otherwise, before building, briefly consider 2–3 plausible directions (not just the most
+dramatic one): brand alignment, typography strategy, layout character, color strategy,
+density, emotional register. Pick the one that best serves this project's actual audience and
+purpose — a premium corporate site and a playful consumer app should not converge on the same
+answer. Don't expose this exploration to the user as deliverable output unless they asked for
 options; it's an internal step that produces one chosen direction plus a one-line reason.
 
 ## 4. Composition and implementation
