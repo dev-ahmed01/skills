@@ -26,3 +26,15 @@ and that the anti-pattern knowledge + mandatory visual review actually catch rea
 | 7 | E-commerce product page | Olive/rust/slate, real client-side variant+cart interactivity | 86/100 | Client-side only, no real checkout |
 | 8 | Complex search/filter interface | Multi-facet filters, real faceted counts, empty state | 87/100 | Found+fixed a real stale-count bug in the empty-state path |
 | 9 | Mobile-first interface | Thumb-zone nav, large touch targets, centers as a phone frame above 520px | 88/100 | Found+fixed decorative nav, then fixed a clone/duplicate-ID bug in that fix itself |
+| 10 | Scoped redesign of an existing component | Real ARIA tabs on benchmark 4's dead preview panel; rest of page provably untouched | 90/100 | Rubric's "originality" axis doesn't fit a task whose goal is zero drift |
+
+All 10 categories from the original benchmark brief are now covered, each with a real build,
+real screenshots, and an honest score — not a simulated or assumed result. Scores ranged
+80-90/100; every one stayed well clear of the rubric's 75%-floor-per-category failure
+condition except deliberately-scoped-down categories (component quality, UX/functionality on
+static mockups), which were scored down honestly rather than padded. Five real defects were
+found and fixed through actual interaction testing across the sweep (mobile nav collapse x2,
+stale facet counts, decorative nav with no destination, a clone/duplicate-ID bug introduced by
+fixing the previous one) — none of them would have been caught by a plan-only or
+screenshot-only review, which is the whole point of `workflows/visual-review.md` being
+mandatory.

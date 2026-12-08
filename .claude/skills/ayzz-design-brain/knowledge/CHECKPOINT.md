@@ -18,4 +18,19 @@
 - `legacy/v0.4.1/**` and all `knowledge/` evidence content (principles.tsv, sources.tsv, recording-index.md, palettes.json, recordings/, project-execution.md) untouched/preserved from the parallel update.
 - Noted via `knowledge/project-execution.md`: there is a real, separate website repo (`dev-ahmed01/Clone`, live at skillsalazar.com, deployed via a Contabo GitHub Actions workflow). This skills repo is knowledge only — it does not contain that website's code and this rebuild did not touch it. Any future "implement/upgrade/deploy" request against that real site is a separate, explicitly-scoped engagement in that repo, not an extension of this one.
 - User has a Google Drive folder of extracted AyzZ videos they consider better/more source material. Confirmed it requires Google sign-in (not publicly fetchable); a Google Drive MCP connector is available in this environment but requires the user to run `/mcp` and authenticate interactively — not completed yet. Treat as a scoped, checkpointed follow-up: attempt auth next session, and if it reveals material not already covered by AY-REC-001, log it here and process it under the existing resumable `recording-workflow.md` process rather than assuming it supersedes what's already recorded.
-- Proof-of-concept run: a student-housing landing page (not part of any real client site) was built, rendered, and screenshotted at 1440/768/390px; one real mobile-nav defect was found and fixed. Scored 80/100 on `evaluation/rubric.md` — strong on design-quality categories, weak on functional completeness (static mockup, no backend), an honest result rather than an inflated one. See individual benchmark entries under `evaluation/benchmarks/` for the full category sweep.
+- Benchmark sweep complete: all 10 project categories from the original benchmark brief
+  (property/accommodation, premium corporate, minimalist product, SaaS, admin dashboard,
+  editorial, e-commerce, complex search/filter, mobile-first, scoped component redesign) each
+  got a real build, real Playwright screenshots, and an honest rubric score — see
+  `evaluation/benchmarks/README.md` for the full table and `evaluation/benchmarks/01-10` for
+  each one's detail. Scores ranged 80-90/100. Five real, non-hypothetical defects were found
+  and fixed through actual interaction testing, not visual inspection alone: mobile nav
+  collapsing with no replacement (found twice, then proactively avoided on the 3rd+ build
+  once it was written into `engineering/components.md`), stale faceted-search counts in an
+  empty-result state, a decorative bottom-nav tab with no real destination, and a
+  clone/duplicate-ID bug introduced while fixing that last one. Three capture/tooling
+  false-positives were investigated and correctly ruled out rather than "fixed": a full-page
+  screenshot stitching artifact, an edge-flush element wrongly read as clipped (resolved via
+  DOM measurement), and a stale browser HTTP cache serving pre-edit markup.
+- Deliberately not attempted: deployment of any build (none of these are real client work;
+  see the `project-execution.md` note on the separate live site above).
