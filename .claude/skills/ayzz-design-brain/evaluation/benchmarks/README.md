@@ -19,3 +19,4 @@ and that the anti-pattern knowledge + mandatory visual review actually catch rea
 |---|---|---|---:|---|
 | 1 | Student accommodation (property) | Minimal (T-019) + Mango palette | 80/100 | Static mockup, no backend |
 | 2 | Premium corporate homepage | Cinematic (T-021) + single amber accent | 81/100 | Mobile nav hidden with no alternative (found, fixed) |
+| 3 | Minimalist product landing | Minimal (T-019), no accent color at all | 83/100 | Static mockup, no backend |
