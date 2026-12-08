@@ -1,5 +1,11 @@
 # Retrieval and knowledge validation — 2026-12-02
 
+Historical note (2026-12-08 rebuild): these 14 checks were run once, ad hoc, and narrated
+here — not committed as runnable code. `tests/test_retrieval.mjs` now encodes the same checks
+(plus new ones for the `retrieval/packs.json` project-category packs and the `engineering/`
+layer) as a real, repeatable test against the actual CLI. Run `node tests/test_retrieval.mjs`
+rather than trusting this file going forward.
+
 Passed using the actual repository ledgers, newly authored index and the same pure JavaScript selection functions embedded in retrieve.mjs:
 - PASS: baseline IDs
 - PASS: recording IDs

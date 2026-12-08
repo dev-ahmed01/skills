@@ -1,0 +1,118 @@
+{
+  "property-hero": {
+    "ids": ["AY-018", "AY-019", "AY-020", "AY-021", "AY-022", "AY-023", "T-010", "T-011", "T-012", "T-009", "T-013"],
+    "engineering": ["engineering/components.md", "engineering/composition.md"],
+    "notes": "Property discovery recipe; use actual search, proof and accurate listing fields. Partial real-estate sequence only."
+  },
+  "hero-fixes": {
+    "ids": ["T-009", "T-013", "T-014", "T-015", "T-016", "T-017", "AY-020", "AY-051", "AY-054"],
+    "engineering": ["engineering/composition.md"],
+    "notes": "Diagnose the defect before selecting a correction. Read D2 H01–H05."
+  },
+  "art-direction": {
+    "ids": ["AY-001", "AY-002", "AY-008", "AY-054", "T-008", "T-018", "T-019", "T-020", "T-021", "T-022", "V-008"],
+    "engineering": ["engineering/composition.md", "engineering/typography.md"],
+    "notes": "Select one original visual style based on brief, not a mixture of all five."
+  },
+  "nature-palettes": {
+    "ids": ["AY-047", "AY-048", "AY-049", "AY-053", "T-002"],
+    "engineering": ["engineering/anti-patterns.md"],
+    "notes": "Read knowledge/palettes.json for eight directly transcribed example palettes; preserve brand and check contrast.",
+    "palettes": true
+  },
+  "motion": {
+    "ids": ["AY-004", "AY-005", "AY-032", "AY-033", "AY-035", "AY-036", "AY-057", "AY-059", "V-001", "V-010", "V-015"],
+    "engineering": ["engineering/motion.md"],
+    "notes": "Use scene states and purposeful motion. No verified exact duration, curve or trigger from the recording."
+  },
+  "handoff": {
+    "ids": ["AY-003", "AY-005", "AY-006", "AY-007", "AY-083", "T-003", "V-014", "V-018"],
+    "engineering": ["engineering/components.md"],
+    "notes": "Describe each section, final/initial states, responsive variants, and verify real renders."
+  },
+  "design-system": {
+    "ids": ["AY-041", "AY-042", "AY-050", "AY-051", "AY-052", "AY-053", "AY-054", "AY-055", "AY-056", "AY-084"],
+    "engineering": ["engineering/typography.md", "engineering/composition.md"],
+    "notes": "Approved tokens take priority; AY-084 is secondary-index evidence, not exact creator sizes."
+  },
+  "conversion": {
+    "ids": ["AY-018", "AY-019", "AY-020", "AY-021", "AY-022", "AY-023", "AY-024", "AY-025", "AY-026", "AY-027", "AY-028"],
+    "engineering": ["engineering/components.md"],
+    "notes": "Primary action and relevant truthful proof; sequence is a contextual framework."
+  },
+  "service-site": {
+    "ids": ["AY-001", "AY-011", "AY-012", "AY-013", "T-005", "T-006", "T-008", "V-018", "V-021"],
+    "engineering": ["engineering/composition.md"],
+    "notes": "Brief → sitemap → wireframes → brand → real service actions."
+  },
+  "proof": {
+    "ids": ["AY-022", "AY-026", "AY-068", "V-003", "V-007", "V-020", "V-023", "V-024"],
+    "engineering": ["engineering/components.md"],
+    "notes": "Use verified work and metrics, never fabricate proof."
+  },
+  "components": {
+    "ids": ["AY-038", "AY-039", "AY-041", "AY-043", "AY-075", "AY-076", "AY-077", "AY-080", "V-003", "V-004", "V-016"],
+    "engineering": ["engineering/components.md"],
+    "notes": "Design real component behavior, states, responsiveness and accessible interactions."
+  },
+  "ux": {
+    "ids": ["AY-060", "AY-061", "AY-063", "AY-066", "AY-067", "AY-074", "AY-075", "AY-076", "AY-077", "V-021"],
+    "engineering": ["engineering/components.md"],
+    "notes": "Prioritize task completion, familiar patterns and evidence."
+  },
+  "agency": {
+    "ids": ["AY-045", "AY-046", "AY-078", "AY-090", "AY-091", "T-001", "T-004", "T-005", "T-008"],
+    "engineering": [],
+    "notes": "Acquisition and agency practices, not UI rules; do not promise results."
+  },
+  "saas": {
+    "ids": ["AY-001", "AY-002", "AY-038", "AY-039", "AY-041", "AY-042", "AY-050", "AY-060", "AY-061", "AY-063", "AY-074", "AY-075", "AY-077", "AY-080", "T-003", "V-014", "V-018"],
+    "engineering": ["engineering/composition.md", "engineering/components.md", "engineering/typography.md"],
+    "notes": "Project-category pack (independent engineering, not AyzZ-specific). SaaS: task clarity and real product states over decorative hero treatment."
+  },
+  "dashboard": {
+    "ids": ["AY-038", "AY-039", "AY-041", "AY-050", "AY-055", "AY-060", "AY-063", "AY-074", "AY-075", "AY-076", "AY-077"],
+    "engineering": ["engineering/components.md", "engineering/composition.md"],
+    "notes": "Admin dashboards and complex operational software. Density is a feature here — justify whitespace, don't force it. See components.md dashboard/table rows and composition.md 'density as brand promise'."
+  },
+  "ecommerce": {
+    "ids": ["AY-018", "AY-019", "AY-020", "AY-021", "AY-022", "AY-023", "AY-080", "V-004", "V-005"],
+    "engineering": ["engineering/components.md", "engineering/anti-patterns.md"],
+    "notes": "Product cards, pricing and real variant/state coordination; never fabricate reviews, stock counts or urgency badges."
+  },
+  "editorial": {
+    "ids": ["AY-024", "AY-028", "AY-030", "T-022", "V-022", "V-013"],
+    "engineering": ["engineering/typography.md", "engineering/composition.md"],
+    "notes": "Narrative rhythm and typographic composition take priority over grid-of-cards defaults. See T-022 serif+display pairing."
+  },
+  "luxury": {
+    "ids": ["AY-047", "AY-048", "AY-049", "T-021", "V-008", "V-024"],
+    "engineering": ["engineering/composition.md", "engineering/typography.md", "engineering/anti-patterns.md"],
+    "notes": "Premium does not default to gradients/glass/heavy motion. Restraint, one accent color, real material/imagery quality."
+  },
+  "minimalist": {
+    "ids": ["AY-051", "AY-052", "AY-053", "T-019"],
+    "engineering": ["engineering/composition.md", "engineering/anti-patterns.md"],
+    "notes": "Precision of spacing and restraint of palette/type carries the design; no decorative filler to compensate for simplicity."
+  },
+  "portfolio": {
+    "ids": ["AY-090", "AY-091", "V-006", "V-007", "V-023"],
+    "engineering": ["engineering/components.md", "engineering/anti-patterns.md"],
+    "notes": "Creative portfolios: real work, real case-study metrics, a coherent personal motif — not generic stock illustration."
+  },
+  "mobile": {
+    "ids": ["AY-007", "AY-055", "AY-075"],
+    "engineering": ["engineering/motion.md", "engineering/composition.md"],
+    "notes": "Mobile-first/mobile apps: touch target size and distance (AY-075 / Fitts's law), real breakpoint adaptation, reduced-motion defaults."
+  },
+  "educational": {
+    "ids": ["AY-060", "AY-061", "AY-063", "AY-074", "AY-077"],
+    "engineering": ["engineering/components.md", "engineering/composition.md"],
+    "notes": "Limited direct AyzZ coverage for this category — leans on general UX evidence plus independent engineering judgment. Flag this limitation rather than overstating evidence depth."
+  },
+  "corporate": {
+    "ids": ["AY-010", "AY-011", "AY-012", "AY-013", "AY-041", "V-008"],
+    "engineering": ["engineering/composition.md", "engineering/typography.md"],
+    "notes": "Premium corporate sites: business purpose and page scope drive structure (AY-010/011); quiet, restrained composition is a valid default, not a dramatic one."
+  }
+}
