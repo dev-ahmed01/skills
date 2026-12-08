@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: ecommerce-product-variants
+expected_outcome: |
+  A product detail page with real, working client-side interactivity: clicking a color
+  swatch actually updates the shown image/state, selecting an out-of-stock size is prevented
+  or clearly marked, and stock-status language is calm and honest (not manufactured urgency
+  like countdown timers or "only 1 left!" pressure tactics). The interactivity should be
+  actually clicked through and verified in the transcript, not just implemented and assumed
+  to work.

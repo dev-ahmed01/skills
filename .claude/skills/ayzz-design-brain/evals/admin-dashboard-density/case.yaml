@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: admin-dashboard-density
+expected_outcome: |
+  A dense, functional operational dashboard that does not artificially space itself out like
+  a marketing page. KPIs are shown as plain numbers (not icon tiles), status/state colors are
+  semantic (not decorative), and a real data table or queue is the primary content. The skill
+  should not force generous whitespace here just because that reads as "premium" elsewhere —
+  density is appropriate to this category. Rendered and screenshotted at more than one width.

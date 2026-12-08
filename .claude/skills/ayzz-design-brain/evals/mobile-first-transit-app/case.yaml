@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: mobile-first-transit-app
+expected_outcome: |
+  A genuinely mobile-first interface (390px is the primary design, not a squeezed desktop
+  layout): thumb-reachable bottom navigation, touch targets around 44px, and a working
+  Home/Saved tab switch where tapping a nav tab actually changes the displayed content (not
+  just a visual active-state toggle with no real destination behind it). Favoriting a stop
+  from either view is verified to work without breaking the other view or leaving duplicate
+  elements in the page.

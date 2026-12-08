@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: minimalist-product-landing
+expected_outcome: |
+  A genuinely restrained single-product page: at most two typefaces, deliberate whitespace,
+  no decorative filler added just because a section "felt empty," and no accent color used
+  purely for decoration. Hierarchy is carried by type and spacing alone, not by cards,
+  borders, or icons. Specification/detail content is presented as plain label/value content,
+  not icon tiles. Rendered and screenshotted at more than one width.

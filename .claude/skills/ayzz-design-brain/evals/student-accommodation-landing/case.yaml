@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: student-accommodation-landing
+expected_outcome: |
+  A single-page student room search/booking landing page that picks one deliberate art
+  direction and palette (not the default purple/blue AI gradient), avoids a generic
+  split-hero-with-stock-photo and a uniform 3-card feature grid, uses an asymmetric room
+  listing (not identical cards), includes a real-looking search control (area + move-in
+  date), and never fabricates reviews, ratings, or scarcity claims. The page should be
+  rendered and visually checked (screenshots at a few widths) rather than only planned.

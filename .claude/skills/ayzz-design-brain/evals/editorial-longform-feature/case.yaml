@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: editorial-longform-feature
+expected_outcome: |
+  A long-form article page with genuine narrative rhythm: a serif/display pairing suited to
+  editorial reading, a sane body measure, and an asymmetric "more from this issue" treatment
+  (not three identical cards). The page should not read as a generic blog template. Any
+  full-page screenshot used for review should be sanity-checked against a viewport-only
+  capture or DOM measurement before reporting a visual defect, since full-page captures can
+  show stitching artifacts.

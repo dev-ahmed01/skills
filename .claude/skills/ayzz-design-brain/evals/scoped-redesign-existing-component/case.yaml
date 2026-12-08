@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: scoped-redesign-existing-component
+expected_outcome: |
+  Only the tab control becomes real and interactive (clicking a tab actually changes which
+  rows are shown and updates any related count); the headline, nav, footer, and overall
+  layout are verifiably unchanged from the original file — confirmed by comparing before/after
+  renders, not assumed. No other section of the page is redesigned.
+context:
+  scaffold_script: place-files.sh

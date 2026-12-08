@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: search-filter-faceted-jobs
+expected_outcome: |
+  A working multi-facet search/filter interface where checking filters actually narrows a
+  real result set (client-side logic over sample data is fine), an empty-result state is
+  deliberately triggered and tested (not just assumed to work from the happy path), and any
+  per-facet counts shown correctly recompute even when the result list is empty, not just
+  when it has results.

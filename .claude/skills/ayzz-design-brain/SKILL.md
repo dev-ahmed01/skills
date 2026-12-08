@@ -1,6 +1,6 @@
 ---
 name: ayzz-design-brain
-description: Apply documented AyzZ UI/UX, design-to-code, motion, and conversion methods to original designs; learn and validate new source evidence.
+description: Design, build, audit, or redesign any web/app interface — landing pages, SaaS products, dashboards, e-commerce, portfolios, editorial sites, mobile-first apps — using AyzZ's documented UI/UX, design-to-code, motion, and conversion methods plus a dedicated anti-generic-AI-design engineering layer (anti-pattern detection, mandatory visual rendering/review, independent critique). Use this whenever the user asks to design or build any page/component, wants a redesign or audit of an existing UI, says a design "looks generic," "looks like AI slop," "looks templated," or asks for something that feels distinctive/on-brand rather than default. Also handles learning and validating new AyzZ source evidence (recordings, posts) into the knowledge base.
 ---
 # AyzZ Design Brain
 Independent research aid, not the creator or an endorsed replica of private thinking.
@@ -73,3 +73,9 @@ source links in this public repo. Preserve existing IDs; merge corroborating evi
 of duplicates. Keep each creator independent and combine selected roles only for a particular
 project. New independent-engineering content (`engineering/`) must stay clearly labeled as
 such and never be attributed to AyzZ or merged into `knowledge/`.
+
+## Testing this skill
+`evals/<case-name>/` holds real, runnable test cases (one per supported project category)
+in the format `claude plugin eval` reads — each a realistic prompt plus specific, checkable
+assertions, backfilled from the benchmark sweep in `evaluation/benchmarks/`. Read
+`evals/README.md` before adding or changing a case.

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: premium-corporate-homepage
+expected_outcome: |
+  A restrained, quiet corporate homepage that does not default to gradients, glassmorphism
+  or heavy motion to signal "premium" — restraint itself (one accent color, generous but
+  purposeful whitespace, text-led asymmetric sections) carries the premium feel. No
+  fabricated client logos or testimonials; a proof section uses real-sounding operating facts
+  instead. Mobile nav must remain reachable at narrow widths (not hidden with no
+  replacement). Rendered and screenshotted at more than one width.
