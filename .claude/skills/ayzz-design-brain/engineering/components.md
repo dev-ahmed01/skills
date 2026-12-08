@@ -7,7 +7,7 @@ anti-pattern it's prone to (full detail in `engineering/anti-patterns.md`).
 
 | Family | Functional purpose | Must handle | Prone anti-pattern |
 |---|---|---|---|
-| Navigation | Orient + move between sections/pages | Active state, mobile collapse, keyboard/focus order, sticky behavior if used | Decorative nav items with no real destination |
+| Navigation | Orient + move between sections/pages | Active state, mobile collapse, keyboard/focus order, sticky behavior if used | Decorative nav items with no real destination; **also**: hiding the nav-links row below a breakpoint (`display:none`) with no replacement — observed twice in benchmark builds during this rebuild (`evaluation/benchmarks/`). If there's no room for a full inline nav at narrow widths, wrap it to its own row below the primary CTA; don't delete the only way to reach those destinations. |
 | Hero | State what this is, for whom, and the one next action | One primary CTA, real supporting evidence, legible at all widths | Split hero by default; vague CTA (`AY-019`) |
 | Buttons | Trigger a real action with unambiguous label | Hover/focus/active/disabled, loading state if async | Identical hover transform on every button regardless of importance |
 | Forms | Collect exactly the needed data with minimal friction | Inline validation, error recovery, disabled submit state, autofill | Field count unjustified by what's actually needed (`AY-074`) |

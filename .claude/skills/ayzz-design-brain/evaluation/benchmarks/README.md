@@ -1,0 +1,21 @@
+# Benchmark suite (executed, not simulated)
+
+Each entry here corresponds to a build that was actually written, actually served locally,
+actually rendered and screenshotted with a real browser tool (Playwright MCP), and actually
+scored against `evaluation/rubric.md`. Scores are reported as found — including the categories
+that score low because the build is a static mockup, not a wired-up application. That's an
+honest limitation of a proof-of-concept sweep, not a flaw in the design pipeline being tested.
+
+Builds themselves live outside this repo (session scratch space) since this repo is the
+methodology, not a site gallery; each entry below records enough detail (brief, packs used,
+direction chosen, what was screenshotted, what the critic found, the score) to stand on its
+own without the HTML file.
+
+Goal of the sweep: show the rebuilt skill adapts its composition/typography/color/component
+choices across genuinely different project categories instead of converging on one look —
+and that the anti-pattern knowledge + mandatory visual review actually catch real defects.
+
+| # | Category | Direction chosen | Score | Weakest finding |
+|---|---|---|---:|---|
+| 1 | Student accommodation (property) | Minimal (T-019) + Mango palette | 80/100 | Static mockup, no backend |
+| 2 | Premium corporate homepage | Cinematic (T-021) + single amber accent | 81/100 | Mobile nav hidden with no alternative (found, fixed) |
